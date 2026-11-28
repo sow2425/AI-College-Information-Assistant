@@ -1,0 +1,362 @@
+{
+  "college_name": "Apex Institute of Science and Technology",
+  "academic_year": "2026-2027",
+  "minimum_attendance_required": 75,
+  "courses": [
+    {
+      "code": "CS301",
+      "name": "Database Management Systems",
+      "credits": 4,
+      "department": "Computer Science",
+      "semester": 5,
+      "instructor": "Dr. Sarah Jenkins",
+      "instructor_email": "s.jenkins@apex.edu",
+      "schedule": "Mon/Wed 10:00 AM - 11:30 AM",
+      "classroom": "Hall B-204",
+      "prerequisites": ["CS201 Data Structures"],
+      "description": "Concepts of relational database modeling, SQL, normalization, transactions, ACID properties, indexing, and NoSQL storage engines."
+    },
+    {
+      "code": "CS302",
+      "name": "Design and Analysis of Algorithms",
+      "credits": 4,
+      "department": "Computer Science",
+      "semester": 5,
+      "instructor": "Prof. Alan Rivera",
+      "instructor_email": "a.rivera@apex.edu",
+      "schedule": "Tue/Thu 09:00 AM - 10:30 AM",
+      "classroom": "Hall A-101",
+      "prerequisites": ["CS201 Data Structures", "MATH202 Discrete Mathematics"],
+      "description": "Algorithm design paradigms (Divide & Conquer, Dynamic Programming, Greedy), graph algorithms, complexity classes (P vs NP), and approximation algorithms."
+    },
+    {
+      "code": "CS305",
+      "name": "Operating Systems",
+      "credits": 4,
+      "department": "Computer Science",
+      "semester": 5,
+      "instructor": "Dr. Elena Rostova",
+      "instructor_email": "e.rostova@apex.edu",
+      "schedule": "Tue/Thu 11:00 AM - 12:30 PM",
+      "classroom": "Hall C-302",
+      "prerequisites": ["CS202 Computer Organization & Architecture"],
+      "description": "Process management, threads, CPU scheduling, synchronization, deadlocks, memory management, virtual memory, and file systems."
+    },
+    {
+      "code": "AI401",
+      "name": "Artificial Intelligence & Machine Learning",
+      "credits": 3,
+      "department": "Computer Science & AI",
+      "semester": 7,
+      "instructor": "Dr. Marcus Vance",
+      "instructor_email": "m.vance@apex.edu",
+      "schedule": "Wed/Fri 02:00 PM - 03:30 PM",
+      "classroom": "Turing Lab-1",
+      "prerequisites": ["CS302 Algorithms", "MATH301 Linear Algebra & Probability"],
+      "description": "Search heuristics, Supervised Learning, Unsupervised Clustering, Neural Networks, Deep Learning basics, and LLM agent architectures."
+    },
+    {
+      "code": "EC204",
+      "name": "Signals and Systems",
+      "credits": 3,
+      "department": "Electronics & Communication",
+      "semester": 3,
+      "instructor": "Prof. Rajesh Nair",
+      "instructor_email": "r.nair@apex.edu",
+      "schedule": "Mon/Fri 11:30 AM - 01:00 PM",
+      "classroom": "Hall E-102",
+      "prerequisites": ["MATH101 Calculus"],
+      "description": "Continuous and discrete-time signals, Fourier series, Fourier transforms, Laplace transforms, and Z-transforms."
+    }
+  ],
+  "syllabus": [
+    {
+      "course_code": "CS301",
+      "course_name": "Database Management Systems",
+      "units": [
+        {
+          "unit_number": 1,
+          "title": "Introduction & Relational Data Model",
+          "topics": ["Database system concepts & architecture", "Data abstraction & data models", "Entity-Relationship (ER) model", "Relational constraints & relational algebra"],
+          "recommended_hours": 10
+        },
+        {
+          "unit_number": 2,
+          "title": "SQL and Relational Query Processing",
+          "topics": ["DDL, DML, and DCL queries", "Complex joins, subqueries, and aggregate functions", "Views, triggers, and stored procedures", "Query optimization heuristics"],
+          "recommended_hours": 12
+        },
+        {
+          "unit_number": 3,
+          "title": "Normalization & Schema Refinement",
+          "topics": ["Functional dependencies", "First, Second, and Third Normal Forms (1NF, 2NF, 3NF)", "Boyce-Codd Normal Form (BCNF)", "Lossless join decomposition & dependency preservation"],
+          "recommended_hours": 10
+        },
+        {
+          "unit_number": 4,
+          "title": "Transaction Management & Concurrency Control",
+          "topics": ["ACID properties", "Schedules & serializability", "Two-Phase Locking (2PL)", "Timestamp ordering & deadlock handling", "Write-Ahead Logging (WAL) recovery"],
+          "recommended_hours": 12
+        },
+        {
+          "unit_number": 5,
+          "title": "Indexing & Modern Database Trends",
+          "topics": ["B-Trees and B+ Trees indexing", "Hash indexes", "NoSQL architectures (Key-Value, Document, Graph)", "Distributed databases overview"],
+          "recommended_hours": 8
+        }
+      ],
+      "textbooks": [
+        "Database System Concepts (7th Ed.) - Silberschatz, Korth, Sudarshan",
+        "Fundamentals of Database Systems - Elmasri & Navathe"
+      ]
+    },
+    {
+      "course_code": "CS302",
+      "course_name": "Design and Analysis of Algorithms",
+      "units": [
+        {
+          "unit_number": 1,
+          "title": "Foundations & Asymptotic Analysis",
+          "topics": ["Growth of functions & Big-O, Big-Omega, Big-Theta", "Recurrence relations (Master theorem, substitution)", "Sorting algorithms (Merge sort, Quicksort, Heap sort)"],
+          "recommended_hours": 10
+        },
+        {
+          "unit_number": 2,
+          "title": "Divide-and-Conquer & Greedy Techniques",
+          "topics": ["Strassen's matrix multiplication", "Fractional knapsack", "Huffman coding", "Minimum spanning trees (Kruskal and Prim)"],
+          "recommended_hours": 12
+        },
+        {
+          "unit_number": 3,
+          "title": "Dynamic Programming",
+          "topics": ["0/1 Knapsack problem", "Longest Common Subsequence (LCS)", "Matrix chain multiplication", "Shortest paths (Floyd-Warshall, Bellman-Ford)"],
+          "recommended_hours": 12
+        },
+        {
+          "unit_number": 4,
+          "title": "Graph Algorithms & Backtracking",
+          "topics": ["BFS, DFS and topological sort", "Strongly connected components", "N-Queens problem", "Hamiltonian cycle and subset sum"],
+          "recommended_hours": 10
+        },
+        {
+          "unit_number": 5,
+          "title": "NP-Completeness & Approximation",
+          "topics": ["P, NP, NP-Hard, NP-Complete definitions", "Cook-Levin Theorem summary", "Reductions (3-SAT to Clique, Vertex Cover)", "Traveling Salesperson approximation"],
+          "recommended_hours": 8
+        }
+      ],
+      "textbooks": [
+        "Introduction to Algorithms (CLRS) - Cormen, Leiserson, Rivest, Stein",
+        "Algorithm Design - Kleinberg & Tardos"
+      ]
+    },
+    {
+      "course_code": "CS305",
+      "course_name": "Operating Systems",
+      "units": [
+        {
+          "unit_number": 1,
+          "title": "OS Structures & Process Management",
+          "topics": ["Kernel architectures, system calls, and dual mode", "Process state models, PCB, and context switching", "Inter-Process Communication (IPC)", "Threads and multicore programming"],
+          "recommended_hours": 10
+        },
+        {
+          "unit_number": 2,
+          "title": "CPU Scheduling & Synchronization",
+          "topics": ["FCFS, SJF, Priority, Round Robin, Multilevel Queue", "Critical section problem & Peterson's solution", "Semaphores, Mutex locks, and Monitors", "Classical sync problems (Dining Philosophers, Producer-Consumer)"],
+          "recommended_hours": 12
+        },
+        {
+          "unit_number": 3,
+          "title": "Deadlocks & Memory Management",
+          "topics": ["Deadlock characterization & prevention", "Banker's algorithm for avoidance", "Deadlock detection & recovery", "Contiguous memory allocation, Paging, Segmentation"],
+          "recommended_hours": 12
+        },
+        {
+          "unit_number": 4,
+          "title": "Virtual Memory & Storage Management",
+          "topics": ["Demand paging & Page replacement algorithms (FIFO, LRU, Optimal)", "Thrashing & working set model", "Disk scheduling algorithms (SSTF, SCAN, C-SCAN)", "File system structures & allocation methods"],
+          "recommended_hours": 10
+        }
+      ],
+      "textbooks": [
+        "Operating System Concepts - Silberschatz, Galvin, Gagne",
+        "Modern Operating Systems - Andrew S. Tanenbaum"
+      ]
+    },
+    {
+      "course_code": "AI401",
+      "course_name": "Artificial Intelligence & Machine Learning",
+      "units": [
+        {
+          "unit_number": 1,
+          "title": "Foundations & Problem Solving",
+          "topics": ["Intelligent agents & environments", "Informed & uninformed search (A*, Heuristics)", "Adversarial search & Alpha-Beta pruning"],
+          "recommended_hours": 10
+        },
+        {
+          "unit_number": 2,
+          "title": "Supervised Learning",
+          "topics": ["Linear & logistic regression", "Decision trees & Random forests", "Support vector machines (SVM)", "Evaluation metrics (Precision, Recall, ROC-AUC)"],
+          "recommended_hours": 12
+        },
+        {
+          "unit_number": 3,
+          "title": "Neural Networks & Modern AI Agents",
+          "topics": ["Perceptrons, Multi-layer Perceptrons (MLP)", "Backpropagation algorithm", "Convolutional & Recurrent architectures", "Transformer architectures & modern AI reasoning agents"],
+          "recommended_hours": 14
+        }
+      ],
+      "textbooks": [
+        "Artificial Intelligence: A Modern Approach - Russell & Norvig",
+        "Pattern Recognition and Machine Learning - Christopher Bishop"
+      ]
+    }
+  ],
+  "students": [
+    {
+      "student_id": "STU101",
+      "name": "Aarav Sharma",
+      "department": "Computer Science",
+      "semester": 5,
+      "email": "aarav.sharma@student.apex.edu",
+      "attendance": {
+        "CS301": {
+          "course_name": "Database Management Systems",
+          "classes_held": 42,
+          "classes_attended": 38,
+          "attendance_percentage": 90.48,
+          "status": "Safe"
+        },
+        "CS302": {
+          "course_name": "Design and Analysis of Algorithms",
+          "classes_held": 40,
+          "classes_attended": 28,
+          "attendance_percentage": 70.0,
+          "status": "Low Attendance Warning (<75%)"
+        },
+        "CS305": {
+          "course_name": "Operating Systems",
+          "classes_held": 44,
+          "classes_attended": 36,
+          "attendance_percentage": 81.82,
+          "status": "Safe"
+        }
+      }
+    },
+    {
+      "student_id": "STU102",
+      "name": "Priya Patel",
+      "department": "Computer Science",
+      "semester": 5,
+      "email": "priya.patel@student.apex.edu",
+      "attendance": {
+        "CS301": {
+          "course_name": "Database Management Systems",
+          "classes_held": 42,
+          "classes_attended": 40,
+          "attendance_percentage": 95.24,
+          "status": "Safe"
+        },
+        "CS302": {
+          "course_name": "Design and Analysis of Algorithms",
+          "classes_held": 40,
+          "classes_attended": 38,
+          "attendance_percentage": 95.0,
+          "status": "Safe"
+        },
+        "CS305": {
+          "course_name": "Operating Systems",
+          "classes_held": 44,
+          "classes_attended": 41,
+          "attendance_percentage": 93.18,
+          "status": "Safe"
+        }
+      }
+    },
+    {
+      "student_id": "STU103",
+      "name": "Rohan Verma",
+      "department": "Computer Science",
+      "semester": 5,
+      "email": "rohan.verma@student.apex.edu",
+      "attendance": {
+        "CS301": {
+          "course_name": "Database Management Systems",
+          "classes_held": 42,
+          "classes_attended": 26,
+          "attendance_percentage": 61.9,
+          "status": "Critical Attendance Shortage (<75%)"
+        },
+        "CS302": {
+          "course_name": "Design and Analysis of Algorithms",
+          "classes_held": 40,
+          "classes_attended": 24,
+          "attendance_percentage": 60.0,
+          "status": "Critical Attendance Shortage (<75%)"
+        },
+        "CS305": {
+          "course_name": "Operating Systems",
+          "classes_held": 44,
+          "classes_attended": 32,
+          "attendance_percentage": 72.73,
+          "status": "Low Attendance Warning (<75%)"
+        }
+      }
+    }
+  ],
+  "faculty": [
+    {
+      "faculty_id": "FAC01",
+      "name": "Dr. Sarah Jenkins",
+      "designation": "Associate Professor & Head of CS",
+      "department": "Computer Science",
+      "email": "s.jenkins@apex.edu",
+      "office": "Room 312, Science Block",
+      "office_hours": "Tuesdays and Thursdays 2:00 PM - 4:00 PM",
+      "research_interests": ["Distributed Data Systems", "High-Throughput Transaction Processing"],
+      "courses_taught": ["CS301"]
+    },
+    {
+      "faculty_id": "FAC02",
+      "name": "Prof. Alan Rivera",
+      "designation": "Assistant Professor",
+      "department": "Computer Science",
+      "email": "a.rivera@apex.edu",
+      "office": "Room 208, Science Block",
+      "office_hours": "Mondays and Wednesdays 3:00 PM - 5:00 PM",
+      "research_interests": ["Combinatorial Optimization", "Approximation Algorithms"],
+      "courses_taught": ["CS302"]
+    },
+    {
+      "faculty_id": "FAC03",
+      "name": "Dr. Elena Rostova",
+      "designation": "Professor",
+      "department": "Computer Science",
+      "email": "e.rostova@apex.edu",
+      "office": "Room 401, Computing Complex",
+      "office_hours": "Wednesdays 10:00 AM - 1:00 PM",
+      "research_interests": ["Kernel Architectures", "Real-Time Embedded Systems"],
+      "courses_taught": ["CS305"]
+    },
+    {
+      "faculty_id": "FAC04",
+      "name": "Dr. Marcus Vance",
+      "designation": "Professor & AI Lab Director",
+      "department": "Computer Science & AI",
+      "email": "m.vance@apex.edu",
+      "office": "Turing Lab Room 10, AI Wing",
+      "office_hours": "Fridays 1:00 PM - 3:00 PM",
+      "research_interests": ["Deep Generative Models", "Multi-Agent Reinforcement Learning"],
+      "courses_taught": ["AI401"]
+    }
+  ],
+  "academic_policies": {
+    "attendance_rule": "Students must maintain a minimum of 75% attendance in each course to be eligible to sit for end-semester examinations. Medical concessions allow up to 10% relaxation upon verified medical certificates submitted within 7 days of absence.",
+    "grading_scale": "Relative grading: A+ (90-100), A (80-89), B (70-79), C (60-69), D (50-59), F (<50)",
+    "exam_schedule": {
+      "midterm_exams": "October 14, 2026 to October 21, 2026",
+      "end_semester_exams": "December 01, 2026 to December 16, 2026"
+    }
+  }
+}
